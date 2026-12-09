@@ -243,7 +243,7 @@
         <li class="p-5 rounded-xl bg-slate-900 border border-slate-800">
           <span class="text-xs font-mono text-emerald-400">STEP 04</span>
           <h4 class="font-semibold text-white mt-1 mb-2">Cached Single-Pass</h4>
-          <p class="text-xs text-slate-400 leading-relaxed">Prompt caching avoids re-billing repeated context while hard loop guardrails block runaway agent retries.</p>
+          <p class="text-xs text-slate-400 leading-relaxed">Prompt caching avoids re-billing repeated context while hard loop guardrails block runaway agent retries (you pay only 10% of the cost).</p>
         </li>
         <li class="p-5 rounded-xl bg-slate-900 border border-slate-800">
           <span class="text-xs font-mono text-emerald-400">STEP 05</span>
@@ -252,6 +252,90 @@
         </li>
       </ol>
     </div>
+
+      <!-- Model Routing & Hybrid Orchestration Table -->
+<div class="mb-14">
+  <div class="text-center mb-6">
+    <h3 class="text-2xl font-bold text-white">🧭 Model Routing &amp; Hybrid Orchestration</h3>
+    <p class="text-sm text-slate-400 mt-1">
+      Local Ollama models (warm RAM/VRAM residency), prompt-cached Anthropic BYOK models, and Google Gemini BYOK tiers.
+    </p>
+  </div>
+
+  <div class="overflow-x-auto rounded-xl border border-slate-800">
+    <table class="w-full text-left border-collapse text-sm">
+      <thead>
+        <tr class="bg-slate-900 text-slate-200 border-b border-slate-800">
+          <th class="py-4 px-5 font-semibold">Provider Tier</th>
+          <th class="py-4 px-5 font-semibold">Model</th>
+          <th class="py-4 px-5 font-semibold">Routing &amp; Domain Role</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-800 bg-slate-950/60 text-slate-300">
+        <!-- Local Ollama Models -->
+        <tr>
+          <td class="py-4 px-5 font-medium text-teal-400 align-top">🖥️ Local Ollama (Warm RAM/VRAM)</td>
+          <td class="py-4 px-5 font-mono text-xs text-white align-top">🔹 Qwen3:4b</td>
+          <td class="py-4 px-5">Fast triage and classification (<code>SIMPLE</code> vs. <code>COMPLEX</code>/<code>EXTREME</code> decision).</td>
+        </tr>
+        <tr>
+          <td class="py-4 px-5 font-medium text-teal-400 align-top">🖥️ Local Ollama (Warm RAM/VRAM)</td>
+          <td class="py-4 px-5 font-mono text-xs text-white align-top">💻 Qwen2.5-Coder:7b</td>
+          <td class="py-4 px-5"><code>SIMPLE</code> coding across <code>BACKEND</code>, <code>FRONTEND</code>, and <code>DEVOPS</code>, plus <code>COMPLEX</code> routing for <code>FRONTEND</code>.</td>
+        </tr>
+        <tr>
+          <td class="py-4 px-5 font-medium text-teal-400 align-top">🖥️ Local Ollama (Warm RAM/VRAM)</td>
+          <td class="py-4 px-5 font-mono text-xs text-white align-top">🧠 DeepSeek-R1:8b</td>
+          <td class="py-4 px-5"><code>COMPLEX</code> reasoning for <code>BACKEND</code> and <code>DEVOPS</code>, plus <code>EXTREME</code> routing for <code>FRONTEND</code> and <code>QA</code>.</td>
+        </tr>
+        <tr>
+          <td class="py-4 px-5 font-medium text-teal-400 align-top">🖥️ Local Ollama (Warm RAM/VRAM)</td>
+          <td class="py-4 px-5 font-mono text-xs text-white align-top">📚 Gemma3:4b</td>
+          <td class="py-4 px-5">Knowledge and RAG across <code>SIMPLE</code> and <code>COMPLEX</code> routing for <code>QA</code> and <code>KNOWLEDGE</code>.</td>
+        </tr>
+
+        <!-- Anthropic Models -->
+        <tr>
+          <td class="py-4 px-5 font-medium text-emerald-400 align-top">🤖 Anthropic (Prompt-Cached BYOK)</td>
+          <td class="py-4 px-5 font-semibold text-white align-top">⚡ Haiku 5.5</td>
+          <td class="py-4 px-5"><code>SIMPLE</code> tasks across <code>BACKEND</code>, <code>FRONTEND</code>, <code>QA</code>, <code>DEVOPS</code>, and <code>KNOWLEDGE</code>.</td>
+        </tr>
+        <tr>
+          <td class="py-4 px-5 font-medium text-emerald-400 align-top">🤖 Anthropic (Prompt-Cached BYOK)</td>
+          <td class="py-4 px-5 font-semibold text-white align-top">🛠️ Sonnet 5.5</td>
+          <td class="py-4 px-5"><code>COMPLEX</code> tasks across all domains, plus <code>EXTREME</code> tasks in <code>KNOWLEDGE</code>.</td>
+        </tr>
+        <tr>
+          <td class="py-4 px-5 font-medium text-emerald-400 align-top">🤖 Anthropic (Prompt-Cached BYOK)</td>
+          <td class="py-4 px-5 font-semibold text-white align-top">🔥 Fable 5.2</td>
+          <td class="py-4 px-5"><code>EXTREME</code> tasks and anomalies exclusively in <code>BACKEND</code> and <code>DEVOPS</code> routing.</td>
+        </tr>
+
+        <!-- Google Gemini Models -->
+        <tr>
+          <td class="py-4 px-5 font-medium text-sky-400 align-top">✨ Google Gemini (BYOK)</td>
+          <td class="py-4 px-5 font-semibold text-white align-top">💨 Gemini 4 Carbon</td>
+          <td class="py-4 px-5">Fast, cost-optimized execution for <code>SIMPLE</code> tasks.</td>
+        </tr>
+        <tr>
+          <td class="py-4 px-5 font-medium text-sky-400 align-top">✨ Google Gemini (BYOK)</td>
+          <td class="py-4 px-5 font-semibold text-white align-top">⚖️ Gemini 4 Argon</td>
+          <td class="py-4 px-5">Balanced quality and speed for <code>COMPLEX</code> tasks.</td>
+        </tr>
+        <tr>
+          <td class="py-4 px-5 font-medium text-sky-400 align-top">✨ Google Gemini (BYOK)</td>
+          <td class="py-4 px-5 font-semibold text-white align-top">🏆 Gemini 4 Neon</td>
+          <td class="py-4 px-5">Quality-focused execution for <code>EXTREME</code> tasks.</td>
+        </tr>
+        <tr>
+          <td class="py-4 px-5 font-medium text-sky-400 align-top">✨ Google Gemini (BYOK)</td>
+          <td class="py-4 px-5 font-semibold text-white align-top">🧪 Gemini 4 Hydrogen</td>
+          <td class="py-4 px-5">Experimental model for latest capabilities.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
 
     <!-- Operating Modes Comparison Table -->
     <div>
