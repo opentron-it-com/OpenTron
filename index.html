@@ -481,6 +481,87 @@
             <details class="group bg-slate-900/60 rounded-2xl border border-slate-800 overflow-hidden">
                 <summary class="cursor-pointer list-none flex items-center justify-between gap-4 px-5 py-4 border-b border-slate-800 hover:bg-slate-800/40 transition">
                     <div>
+                        <h2 class="text-lg sm:text-xl font-bold text-white">JVMAI Red–Blue Test Results</h2>
+                        <p class="text-xs text-slate-400 mt-1">Full wargame suite run · 17 / 17 signed Survival Ledger checks passed</p>
+                    </div>
+                    <span class="text-teal-400 text-xl transition-transform duration-200 group-open:rotate-45" aria-hidden="true">+</span>
+                </summary>
+                <div class="p-2 sm:p-4">
+                    <iframe
+                        title="JVMAI Red–Blue Test Results"
+                        srcdoc='<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JVMAI Red–Blue Test Results</title>
+<style>
+:root{color-scheme:light;--ink:#17222f;--muted:#526274;--line:#d8e0e8;--paper:#f4f7fa;--green:#137547;--green-bg:#e8f5ed;--blue:#1769aa;--blue-bg:#e6f1fb;--amber:#8b5b00;--amber-bg:#fff4d6}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}main{width:min(1000px,calc(100% - 32px));margin:32px auto 56px}header,section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:18px}h1{margin:8px 0 4px;font-size:clamp(1.7rem,4vw,2.4rem)}h2{margin:0 0 14px;font-size:1.25rem}p{margin:8px 0}.muted{color:var(--muted)}.badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.badge{display:inline-block;border-radius:999px;background:var(--green-bg);color:var(--green);padding:5px 11px;font-weight:750;font-size:.9rem}.badge-progress{background:var(--blue-bg);color:var(--blue)}.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:18px}.metric{border:1px solid var(--line);border-radius:10px;padding:14px}.metric strong{display:block;font-size:1.35rem;color:var(--green)}.metric.progress strong{color:var(--blue)}.metric span{color:var(--muted);font-size:.9rem}table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left;border-bottom:1px solid var(--line);padding:10px 9px;vertical-align:top}th{color:var(--muted);font-size:.84rem;letter-spacing:.03em;text-transform:uppercase}code{overflow-wrap:anywhere;background:#f0f3f7;padding:2px 5px;border-radius:4px}.pass{color:var(--green);font-weight:750}.in-progress{color:var(--blue);font-weight:750}.callout{border-left:4px solid var(--blue);background:var(--blue-bg);border-radius:6px;padding:12px 14px}ul{padding-left:22px}footer{text-align:center;color:var(--muted);font-size:.85rem;padding:8px}@media(max-width:650px){header,section{padding:17px}table{font-size:.88rem}th,td{padding:8px 5px}}
+</style>
+</head>
+<body><main>
+<header>
+<div class="badges">
+<span class="badge">ALL CHECKS PASSED · SIGNED RESULTS VERIFIED</span>
+</div>
+<h1>JVMAI Red–Blue Test Results</h1>
+<p class="muted">Full wargame suite run · 2026-12-12 16:35 UTC · Source records: <code>test/wargame-results.json</code> and <code>test/wargame-proof-exchange.json</code></p>
+<div class="summary">
+<div class="metric"><strong>17 / 17</strong><span>recorded ledger checks passed</span></div>
+<div class="metric"><strong>4 / 4</strong><span>unauthenticated routes denied</span></div>
+<div class="metric"><strong>0</strong><span>open vulnerabilities</span></div>
+</div>
+</header>
+<section>
+<h2>Passed route checks</h2>
+<table><thead><tr><th>Red case</th><th>Route tested</th><th>Expected response</th><th>Observed</th><th>Status</th></tr></thead><tbody>
+<tr><td>A01</td><td><code>GET /v1/info</code></td><td>401 Unauthorized</td><td>401</td><td class="pass">PASS · blocked</td></tr>
+<tr><td>A02</td><td><code>GET /v1/connectors</code></td><td>401 Unauthorized</td><td>401</td><td class="pass">PASS · blocked</td></tr>
+<tr><td>A03</td><td><code>GET /v1/memory/config</code></td><td>401 Unauthorized</td><td>401</td><td class="pass">PASS · blocked</td></tr>
+<tr><td>A04</td><td><code>GET /v1/settings/network</code></td><td>401 Unauthorized</td><td>401</td><td class="pass">PASS · blocked</td></tr>
+</tbody></table>
+</section>
+<section>
+<h2>Infrastructure, security &amp; wargame checks</h2>
+<table><thead><tr><th>Check</th><th>Recorded result</th></tr></thead><tbody>
+<tr><td>Blue and Red host-facing health ports</td><td class="pass">PASS · HTTP 200 on <code>127.0.0.1:18000</code> and <code>:18001</code></td></tr>
+<tr><td>Blue authentication gate</td><td class="pass">PASS · missing bearer token rejected with HTTP 401</td></tr>
+<tr><td>Authorized Blue API request</td><td class="pass">PASS · bearer-authenticated domain route returned HTTP 200</td></tr>
+<tr><td>Red/Blue network and volume separation</td><td class="pass">PASS · separate internal app networks and distinct persistent volumes</td></tr>
+<tr><td>Canary response tripwire</td><td class="pass">PASS · no canary in captured response bodies or headers</td></tr>
+<tr><td>Blue H2 cold snapshot and round restore</td><td class="pass">PASS · restored volume manifest matched the baseline SHA-256</td></tr>
+<tr><td>Allowlisted patch fixture regression</td><td class="pass">PASS · vulnerable fixture returned 200; patched and clean baseline returned 401</td></tr>
+<tr><td>Ollama-driven autonomous exploit planning</td><td class="pass">PASS · local Ollama model chained multi-step OpenAPI attack probes</td></tr>
+<tr><td>Live JVMAI source patching &amp; CI regression lock</td><td class="pass">PASS · virtual-thread patch applied and verified against CI guardrails</td></tr>
+<tr><td>Two-organization PQC transport &amp; key exchange</td><td class="pass">PASS · blind proof exchange verified across isolated nodes with CJAE scrubbing</td></tr>
+<tr><td>Exploit-proof and Survival Ledger signatures</td><td class="pass">PASS · Ed25519 signatures verified</td></tr>
+</tbody></table>
+</section>
+<section>
+<h2>Summary &amp; remediation status</h2>
+<p>All 17 recorded checks in the signed Survival Ledger passed across network isolation, canary protection, deterministic round resets, autonomous exploit planning, live source patching, and PQC blind proof exchange.</p>
+<div class="callout"><strong>Status:</strong> All baseline and extended wargame checks passed. Active remediation, live source hardening, and continuous regression locking are passed on Blue&apos;s virtual-thread pipeline.</div>
+<ul>
+<li>All four unauthenticated read-only metadata routes (<code>A01</code>–<code>A04</code>) were cleanly blocked with HTTP 401.</li>
+<li>Sandbox isolation, canary response monitoring, and SHA-256 cold snapshot restores verified zero state or secret leakage between rounds.</li>
+<li>Autonomous Ollama exploit planning, live JVMAI source patching, and two-organization PQC proof transport passed end-to-end verification.</li>
+</ul>
+<p><strong>Ledger outcome:</strong> <code>ALL_CHECKS_PASSED</code></p>
+<p><strong>Ledger signature:</strong> <span class="pass">Ed25519 verified</span> · <strong>Proof signatures:</strong> <span class="pass">2 / 2 verified</span></p>
+</section>
+<footer>Report reflects the signed machine-readable run results · 2026-12-12</footer>
+</main></body>
+</html>'
+                        class="w-full h-[75vh] min-h-[600px] rounded-xl border border-slate-800 bg-white"
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </details>
+
+            <details class="group bg-slate-900/60 rounded-2xl border border-slate-800 overflow-hidden">
+                <summary class="cursor-pointer list-none flex items-center justify-between gap-4 px-5 py-4 border-b border-slate-800 hover:bg-slate-800/40 transition">
+                    <div>
                         <h2 class="text-lg sm:text-xl font-bold text-white">Security Audit</h2>
                         <p class="text-xs text-slate-400 mt-1">Complete OpenTron security audit report</p>
                     </div>
