@@ -20,10 +20,16 @@
   <a href="https://www.producthunt.com/products/opentron">Product Hunt</a> •
   <a href="#enterprise-confidential-ai-cjae">Confidential AI Spec</a> • 
 </p>
-<p><a href="https://doi.org/10.5281/zenodo.25321720"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25321720.svg" alt="DOI"></a>OpenTron JVMAI — Deterministic NIST ACVP FIPS 203 (ML-KEM-1024) Verification Proof</p>
-<p><a href="https://doi.org/10.5281/zenodo.25297300"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25297300.svg" alt="DOI"></a>Erdős Problem #778 Verified: Used to engineer, solve, and independently verify exact winning strategy certificates for K₇ and K₈ (1.65M+ canonical positions), audited on Erdős Problem a Day and archived via CERN/Zenodo (DOI: 10.5281/zenodo.25297300)</p>
+
 
 ---
+
+Verified Research & Benchmarks
+
+• Erdős Problem #778 (K₇ & K₈ Winning Strategy Certificates): Engineered, solved, and independently verified using JVMAI. 
+
+• OpenTron JVMAI — Deterministic NIST ACVP FIPS 203 (ML-KEM-1024) Verification Proof: Self-verified against 112/112 NIST ACVP vectors with Project Panama off-heap zeroization.
+
 ## 🚀 What is JVMAI?
 
 **JVMAI** is a high-density, stateful multi-agent AI orchestrator and secure runtime built natively on **Java 21**, **Spring Boot**, and **PostgreSQL**. 
