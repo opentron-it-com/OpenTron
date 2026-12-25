@@ -30,7 +30,7 @@ Every architectural claim behind **JVMAI** is backed by reproducible, open-acces
 
 | Verification Pillar | Domain & Achievement | CERN Zenodo DOI |
 | :--- | :--- | :--- |
-| **🏆 OEIS A391159 Row `n = 8`** | **Computational Algebra Milestone (1954 Frontier):** Synthesized, audited, and ran a zero-dependency Java 21 solver extending OEIS A391159 to order 8 — classifying all **3,684,030,417** non-isomorphic semigroups by center size across 20 threads (`3` OEIS checksums verified). | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25624984.svg)](https://doi.org/10.5281/zenodo.25624984) |
+| **🏆 OEIS A391159 World Record Row `n = 8`** | **Computational Algebra Milestone (1954 Frontier):** Synthesized, audited, and ran a zero-dependency Java 21 solver extending OEIS A391159 to order 8 — classifying all **3,684,030,417** non-isomorphic semigroups by center size across 20 threads (`3` OEIS checksums verified). | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25624984.svg)](https://doi.org/10.5281/zenodo.25624984) |
 | **🛡️ NIST ACVP FIPS 203** | **Post-Quantum Cryptography:** Verified quantum-resistant **ML-KEM-1024** key encapsulation and Java 21 Project Panama off-heap memory zeroization against official NIST ACVP test vectors. | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25624984.svg)](https://doi.org/10.5281/zenodo.25624984) |
 | **📐 Erdős Problem #778** | **Automated Formal Strategy Proof:** Deterministic winning strategy certificates synthesized, formally audited, and verified locally via JVMAI's multi-agent engine with zero telemetry. | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25624984.svg)](https://doi.org/10.5281/zenodo.25624984) |
 
